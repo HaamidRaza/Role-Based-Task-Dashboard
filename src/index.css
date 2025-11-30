@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+
+#TaskList::-webkit-scrollbar{
+  display: none;
+}
+#AllTask::-webkit-scrollbar{
+  display: none;
+}
